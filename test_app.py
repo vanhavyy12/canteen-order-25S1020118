@@ -19,6 +19,14 @@ class TestCanteenOrder(unittest.TestCase):
         self.assertFalse(app.them_vao_gio("M01", 11))
         self.assertEqual(app.gio_hang, {})
 
+    def test_xem_gio_hang_trong(self):
+        self.assertEqual(app.xem_gio_hang(), 0)
+
+    def test_xem_gio_hang_co_mon(self):
+        app.them_vao_gio("M01", 2)  # 30000
+        app.them_vao_gio("M03", 1)  # 5000
+        self.assertEqual(app.xem_gio_hang(), 35000)
+
 
 if __name__ == "__main__":
     unittest.main()
