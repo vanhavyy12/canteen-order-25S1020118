@@ -9,21 +9,6 @@ gio_hang = {}  # mã món -> số lượng trong giỏ
 
 
 def them_vao_gio(ma_mon, so_luong):
-    pass
-
-
-def xem_gio_hang():
-    pass
-
-
-def thanh_toan(tien_khach_dua):
-    pass
-
-
-if __name__ == "__main__":
-    print("Đặt món căng tin")
-
-def them_vao_gio(ma_mon, so_luong):
     if so_luong <= 0:
         return False
     mon_tim_thay = None
@@ -40,3 +25,16 @@ def them_vao_gio(ma_mon, so_luong):
 
     gio_hang[ma_mon] = so_luong_hien_tai + so_luong
     return True
+
+
+def xem_gio_hang():
+    pass
+
+
+def thanh_toan(tien_khach_dua):
+    pass
+
+
+if __name__ == "__main__":
+    print("Đặt món căng tin")
+
